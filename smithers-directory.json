@@ -1,0 +1,13 @@
+{
+  "name": "hello-world-workflows",
+  "description": "Minimal Smithers hello-world workflow for smithers.directory demos.",
+  "workflows": [
+    {
+      "name": "hello-world",
+      "entry": "workflows/hello-world.tsx",
+      "description": "A minimal durable workflow that returns a greeting.",
+      "tags": ["hello-world", "demo"],
+      "capabilities": ["agent"]
+    }
+  ]
+}
